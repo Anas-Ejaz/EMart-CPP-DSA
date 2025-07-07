@@ -2,4 +2,4 @@
 55	bun	20	15
 2	Orange	70	5
 1	Milk	50	4
-7	Cola	210	10
+10	fanta	200	2

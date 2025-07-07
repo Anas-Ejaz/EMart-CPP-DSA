@@ -1473,9 +1473,9 @@ class login{
         int centerX = loginWindow->w() / 2 - elementWidth / 2; // Horizontal centering
         int startY = loginWindow->h() / 3; // Start Y position for elements
 
-        Fl_Box* usernameLabel = new Fl_Box(centerX - labelWidth - 10, startY, labelWidth, labelHeight, "Username:");
+        Fl_Box* usernameLabel = new Fl_Box(centerX - labelWidth - 200, startY, labelWidth, labelHeight, "Username:");
         usernameLabel->labelcolor(FL_WHITE);
-        usernameLabel->align(FL_ALIGN_CENTER);
+        usernameLabel->align(FL_ALIGN_RIGHT);
         usernameInput = new Fl_Input(centerX, startY, elementWidth, elementHeight);
 
         Fl_Box* passwordLabel = new Fl_Box(centerX - labelWidth - 10, startY + spacing, labelWidth, labelHeight, "Password:");
@@ -1493,7 +1493,7 @@ class login{
         }, this);
 
         // Login Button
-        Fl_Button* loginButton = new Fl_Button(centerX - 20, startY + 3 * spacing, 120, 35, "Login");
+        Fl_Button* loginButton = new Fl_Button( centerX + 140, startY + 3 * spacing, 120, 35, "Login");
         loginButton->color(FL_BLUE);
         loginButton->labelcolor(FL_WHITE);
         loginButton->callback([](Fl_Widget*, void* data) {
@@ -1554,7 +1554,7 @@ class login{
             }
         }, this);
 
-        Fl_Button* signupButton = new Fl_Button(centerX + 140, startY + 3 * spacing, 120, 35, "Sign Up");
+        Fl_Button* signupButton = new Fl_Button(centerX -20, startY + 3 * spacing, 120, 35, "Sign Up");
         signupButton->color(FL_BLUE);
         signupButton->labelcolor(FL_WHITE);
         signupButton->callback([](Fl_Widget*, void* data) {
